@@ -83,16 +83,7 @@ C/C++       █████████░░░░░░░░░░░░░�
 <p align="center">
 <a href="https://github.com/Sunil-Mak?tab=repositories"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Sunil-Mak&repo=DigiShield&theme=radical&hide_border=true&bg_color=0d1117"/></a>
 <a href="https://github.com/Sunil-Mak?tab=repositories"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Sunil-Mak&repo=VaultX&theme=radical&hide_border=true&bg_color=0d1117"/></a>
-</p>📚 Research & Publications
-<div align="center">Real-Time Analytics in Python: A Dashboard for Business Insights
-International Journal of Scientific Research in Engineering and Management (IJSREM)
-Volume 09 · Issue 04 · April 2025
 
-
-Authors: Makwana Sunil R · Kathur Karan N · Mr. Niraj Bhagchandani
-</div>- Co-authored research on a Python-based real-time analytics dashboard for business insights.
-- Contributed across Python/dashboard development, data processing and analysis, data visualization, research, documentation, and paper writing.
-- Technologies discussed: Python, Pandas, NumPy, Flask, Dash, Plotly, Matplotlib, Seaborn, Apache Kafka, RabbitMQ, PostgreSQL, and Redis.
 📄 View Published Research Paper (DOI)
 🎧 Now Playing
 <p align="center">
